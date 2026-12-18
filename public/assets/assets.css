@@ -1,0 +1,5 @@
+/* Suggested image sizing for DevTrack */
+.dt-hero-illustration { display:block; width:100%; max-width:42rem; height:auto; }
+.dt-avatar { width:2.5rem; height:2.5rem; border-radius:9999px; object-fit:cover; }
+.dt-project-cover { display:block; width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:0.875rem; }
+.dt-icon-art { width:1.5rem; height:1.5rem; flex:none; }

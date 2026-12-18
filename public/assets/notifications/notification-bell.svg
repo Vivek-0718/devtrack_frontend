@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="190" height="210" viewBox="0 0 190 210" fill="none" role="img"><defs>
+  <linearGradient id="g-indigo" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6366F1"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+  <linearGradient id="g-blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3B82F6"/><stop offset="1" stop-color="#06B6D4"/></linearGradient>
+  <linearGradient id="g-violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8B5CF6"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+  <linearGradient id="g-card" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#F1F5FF"/></linearGradient>
+  <linearGradient id="g-skin" x1="0" y1="0" x2="0.8" y2="1"><stop stop-color="#FFD7BD"/><stop offset="1" stop-color="#F4A77E"/></linearGradient>
+  <linearGradient id="g-laptop" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#334155"/><stop offset="1" stop-color="#0F172A"/></linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="12"/><feOffset dy="12"/><feComponentTransfer><feFuncA type="linear" slope="0.14"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="22"/></filter>
+</defs><path d="M95 20 C60 20 45 48 45 82 V114 L28 139 Q20 154 38 154 H152 Q170 154 162 139 L145 114 V82 C145 48 130 20 95 20Z" fill="url(#g-indigo)"/><path d="M75 171 Q95 197 115 171" stroke="#8B5CF6" stroke-width="12" stroke-linecap="round"/><circle cx="148" cy="39" r="27" fill="#EF4444" stroke="white" stroke-width="6"/><path d="M148 25 V43 M148 54 V55" stroke="white" stroke-width="6" stroke-linecap="round"/></svg>
